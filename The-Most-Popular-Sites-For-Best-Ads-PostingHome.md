@@ -5,9 +5,9 @@ You can now use classified ads to add to your budget. We will show you 8 classif
 ### *There Are Many Online Sites For Buying And Selling That Offer Free Classified Ads.*
 ### *Buying Or Selling A Car Is Easy.*
 
-You can sell your old car and talk to people who buy and sell new and used cars. You can find out more about car brands and models, as well as how to finance a car and how much it will cost per month. There are also lease options. There are also tips, tests, and guides.
+You can sell your old car and talk to people who buy and sell new and used cars. You can find out more about car  and models, as well as how to finance a car and how much it will cost per month. There are also lease options. There are also tips, tests, and guides.
 
-They are all used the same way, and they may become more popular in the future. Switching from one free ad service to another best ads posting  is a little harder, but publishing is quick and easy.
+They are all used the same way, and they may become more popular in the future. Switching from one best ads posting  is a little harder, but publishing is quick and easy.
 
 It started out as a search engine to help people find fast and cheap loans, but over time it has changed to meet the growing demand for other services. It makes it easy to quickly sell things like cars, houses, services, and used items. The home page doesn't have any ads on it. It's easy to find ads, and they don't show up very often in search results.
 
