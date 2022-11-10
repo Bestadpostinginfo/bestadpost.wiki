@@ -17,5 +17,5 @@ It's been around for a long time, and you can still post free ads on it. Adverti
 
 Classified Submission is also an off-page SEO method for promoting your company's products and services online and making more people aware of your brand. It will also help people find your website when they use search engines. If you get backlinks from the top 10 free classified ad sites every day, your SEO and keyword ranking will go through the roof.
 
-Major sites for free classified ads offer do-follow links to people in their own  all the time. Some of the best sites for free classifieds and best ads posting  only let you post for a certain amount of time before you have to pay. In this post, though, we'll try to tell you about the top 100 sites where you can post free classified ads.
+Major sites for free classified ads offer do-follow links to people in their own  all the time. Some of the best sites for free classifieds and best ads posting  only let you post for a certain amount of time before you have to pay. In this post, though, we'll try to[ tell you about the top 100 sites ](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwin4561naP7AhWF6aQKHYj1BaIQFnoECC0QAQ&url=https%3A%2F%2Ffind-and-update.company-information.service.gov.uk%2Fcompany%2F04438153&usg=AOvVaw36zS4O0D6oAsVTiVVKT5K0)where you can post free classified ads.
 
